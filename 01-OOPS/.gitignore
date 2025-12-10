@@ -1,0 +1,19 @@
+# Build outputs
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.so
+*.dll
+
+# Executables without extension (common on Unix/Linux)
+/*
+!*.cpp
+!*.h
+!*.hpp
+!*.c
+!*.cc
+!*.gitignore
+!Makefile
+!CMakeLists.txt
